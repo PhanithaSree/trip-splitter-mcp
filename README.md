@@ -89,6 +89,12 @@ ignores.
 
 ## Development
 
+Run the tests:
+
+```shell
+uv run pytest
+```
+
 Open the server in the MCP Inspector to try the tools by hand:
 
 ```shell
