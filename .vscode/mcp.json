@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "trip-splitter": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "--directory", "${workspaceFolder}", "trip-splitter"]
+    }
+  }
+}
